@@ -1,1 +1,1 @@
-![MCU](https://raw.githubusercontent.com/HE-Arc/todarc/administration/20180927_141755.jpg)
+![MCU](https://raw.githubusercontent.com/HE-Arc/todarc/administration/MLD Todarc.png)
