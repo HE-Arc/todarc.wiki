@@ -11,12 +11,14 @@ A simple clone is enough to install the app, but it won't be enough to make it w
 
 The configuration is made through environment variable. You can check the useful variables in the config of the app
 
-# Deployement
+# Deployment
 
 To deploy you'll need to set the git config on the server, to be able to stash. Nothing will be pushed on the server, don't worry.
 
-On your repository you will need to have a deploy branch that will be used for the deployement.
+On your repository you will need to have a deploy branch that will be used for the deployment.
 
 a script called `deploy.sh` is on the repository, it will be used to merge master on deploy, connect in ssh on the server, retrieve all modifications, run migrations, clear cache and compile JS/SCSS.
 
 After running it the app will be ready to use !
+
+/!\ You will be on the master branch after deployment.
