@@ -5,7 +5,14 @@ For the installation you need to follow the requirement :
 - https://github.com/HE-Arc/slides-devweb/wiki/Deploiement
 - https://github.com/HE-Arc/webapp-server/blob/master/files/laravel/README.md
 
-A simple clone is enough to install the app, but it won't be enough to make it work. Follow the deployment section for that
+A simple clone is enough to install the app, but it won't be enough to make it work. Follow the deployment section for that.
+
+If you want fake data to run the app you'll need to run
+
+```sh
+php artisan migrate
+php artisan db:seed
+```
 
 # Env Variable
 
