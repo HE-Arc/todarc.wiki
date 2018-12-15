@@ -3,3 +3,4 @@
 - Modèle conceptuel de données : [MCD](MCD)
 - Wireframes : [Mockup](Mockup)
 - Deployment: [Deployment](Deployment)
+- Bugs and problems: [Bugs and problem](Bugs)
